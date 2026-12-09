@@ -2,7 +2,7 @@
 
 Class work and home work of the Front-End course at Beetroot Academy, one folder per lesson. The work was committed between 18 February and 26 March 2020; two commits in August 2026 raised the dependency versions of the course projects.
 
-**Index:** https://albert.luppol.com/beetroot/index/ (GitHub Pages; the page is `index/index.html`). It lists 40 numbered sessions, 37 lessons and 3 exams (rows 18, 35 and 39), with links to the class work and home work.
+**Index:** https://albert.luppol.com/beetroot/index/ (GitHub Pages; the page is `index/index.html`). It lists 40 numbered sessions, 37 lessons and 3 exams (rows 18, 35 and 39), with links to the class work and home work. Every lesson folder under `source/` is linked; the Gulp lesson, which has no built page, links to its source on GitHub.
 
 ## Layout
 
